@@ -36,6 +36,10 @@ catchmeif404 product showroom. The anonymous-developer case-file persona is reti
   `.frame--screen`). The detail overlay copies the rack's frame (`#detail-frame` in home.js).
 - `figdex/index.html` (`/figdex/`) and `figdex/privacy.html` (`/figdex/privacy`) are standalone, inline-styled, bilingual pages for Google OAuth verification (TK-240). `figdex/privacy.html` is a verbatim copy of figdex `backend/src/main/resources/static/privacy.html` (version 2, effective 2026-11-06; source commit in an HTML comment). Do not edit the policy text here: change it in figdex first, then re-copy.
 
+- `nightshift-jira/privacy.html` (`/nightshift-jira/privacy`) is the bilingual privacy policy of the nightshift for Jira
+  Forge app (Codegeist 2026), linked from the app's Atlassian distribution settings. Published 2026-12-07 at the owner's
+  request. The app's source is `../nightshift-jira`; change this page when what the app stores changes.
+
 ## Development and verification
 
 ```bash
