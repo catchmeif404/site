@@ -26,7 +26,7 @@
 
   <section id="en" lang="en">
     <h1>nightshift for Jira privacy policy</h1>
-    <p>Effective December 7, 2026 · Version 1</p>
+    <p>Effective December 7, 2026 · Version 2</p>
     <p>nightshift for Jira (the "app") is a Forge app for Jira Cloud made by catchmeif404. It runs on Atlassian's Forge
       platform. This policy says what the app reads, what it stores and where.</p>
 
@@ -36,6 +36,9 @@
         links, status, priority and creation time. The app reads them to check whether a work item is ready for an AI
         coding agent.</li>
       <li>Whether the person using the app is a Jira site admin, to decide who may create a runner token.</li>
+      <li>When a work item is assigned to someone or gets a comment: the account type and display name of the new
+        assignee and of the accounts mentioned in the comment, and the comment text, to find mentions. The app uses
+        this only to tell an AI agent (an app account) from a person; it does not store the comment text.</li>
     </ul>
     <p>Screens and Rovo actions read Jira as the person using them, so the app never sees a work item that person cannot
       see in Jira.</p>
@@ -51,6 +54,9 @@
         person agreed to add through the Rovo agent.</li>
       <li>Development information (branch, last commit and pull request) that your runner reports, shown in the work
         item's Development panel. A commit includes its author's name and email as recorded in git.</li>
+      <li>A guard record when the app takes a work item back from an AI agent or warns about a mention: the time, the
+        agent's display name and the reasons (issue property <code>nightshift.agent-guard</code>), at most the latest 10
+        events. The app also changes the assignee back to the previous person and posts a comment explaining why.</li>
     </ul>
     <p>In the app's own Forge storage: only a one-way hash of the runner token. No account IDs, names, emails or work
       item content are kept there.</p>
@@ -69,7 +75,7 @@
       The app does not log runner tokens or work item descriptions.</p>
 
     <h2>6. Deleting data</h2>
-    <p>Uninstalling the app deletes its Forge storage and the development information it sent. Approval and run
+    <p>Uninstalling the app deletes its Forge storage and the development information it sent. Approval, run and guard
       records, labels and comments are part of your work items; you can remove them in Jira like any other work item
       data.</p>
 
@@ -80,13 +86,14 @@
 
   <section id="ko" lang="ko">
     <h1>nightshift for Jira 개인정보 처리방침</h1>
-    <p>시행일: 2026년 12월 7일 · 버전 1</p>
+    <p>시행일: 2026년 12월 7일 · 버전 2</p>
     <p>nightshift for Jira(이하 "앱")는 catchmeif404가 만든 Jira Cloud용 Forge 앱이며, Atlassian의 Forge 플랫폼에서 실행됩니다. 이 방침은 앱이 무엇을 읽고, 무엇을 어디에 저장하는지 설명합니다.</p>
 
     <h2>1. 앱이 읽는 정보</h2>
     <ul>
       <li>이용자가 여는 업무 항목과 nightshift 대기열에 넣은 업무 항목의 필드: 요약, 설명, 레이블, 업무 유형, 연결, 상태, 우선순위, 생성 시각. AI 코딩 에이전트에게 맡길 준비가 됐는지 판정하는 데 씁니다.</li>
       <li>이용자가 Jira 사이트 관리자인지 여부. 러너 토큰을 누가 만들 수 있는지 정하는 데 씁니다.</li>
+      <li>업무 항목의 담당자가 바뀌거나 댓글이 달릴 때: 새 담당자와 댓글에서 멘션된 계정의 계정 유형과 표시 이름, 그리고 멘션을 찾기 위한 댓글 내용. AI 에이전트(앱 계정)와 사람을 구분하는 데만 쓰며, 댓글 내용은 저장하지 않습니다.</li>
     </ul>
     <p>화면과 Rovo 액션은 이용자 본인의 권한으로 Jira를 읽으므로, 그 이용자가 Jira에서 볼 수 없는 업무 항목은 앱도 보지 않습니다.</p>
 
@@ -97,6 +104,7 @@
       <li>러너가 알린 상태와 메모를 담은 실행 기록(이슈 속성 <code>nightshift.run</code>), 최근 20건까지.</li>
       <li><code>nightshift</code> 레이블, 러너의 검토 결과 댓글, Rovo 에이전트를 통해 사람이 동의해 추가한 완료 조건.</li>
       <li>러너가 알린 개발 정보(브랜치, 마지막 커밋, 풀 리퀘스트). 업무 항목의 개발 칸에 표시되며, 커밋에는 git에 기록된 작성자 이름과 이메일이 들어 있습니다.</li>
+      <li>앱이 AI 에이전트에게서 업무 항목을 되돌리거나 멘션에 경고했을 때의 감시 기록: 시각, 에이전트 표시 이름, 이유(이슈 속성 <code>nightshift.agent-guard</code>), 최근 10건까지. 이때 앱은 담당자를 이전 사람으로 되돌리고 이유를 댓글로 남깁니다.</li>
     </ul>
     <p>앱 자체의 Forge 저장소에는 러너 토큰의 단방향 해시만 저장합니다. 계정 ID, 이름, 이메일, 업무 항목 내용은 저장하지 않습니다.</p>
 
@@ -110,7 +118,7 @@
     <p>Forge는 앱의 로그를 Atlassian이 정한 기간 동안 보관하며, 로그에는 업무 항목 키와 오류 메시지가 들어갈 수 있습니다. 앱은 러너 토큰이나 업무 항목 설명을 로그에 남기지 않습니다.</p>
 
     <h2>6. 정보 삭제</h2>
-    <p>앱을 제거하면 앱의 Forge 저장소와 앱이 보낸 개발 정보가 삭제됩니다. 승인 기록, 실행 기록, 레이블, 댓글은 업무 항목의 일부이므로 다른 업무 항목 데이터처럼 Jira에서 지울 수 있습니다.</p>
+    <p>앱을 제거하면 앱의 Forge 저장소와 앱이 보낸 개발 정보가 삭제됩니다. 승인 기록, 실행 기록, 감시 기록, 레이블, 댓글은 업무 항목의 일부이므로 다른 업무 항목 데이터처럼 Jira에서 지울 수 있습니다.</p>
 
     <h2>7. 문의</h2>
     <p>이 방침에 관한 문의: <a href="https://github.com/catchmeif404/nightshift/issues">github.com/catchmeif404/nightshift/issues</a></p>
