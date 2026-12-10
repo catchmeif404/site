@@ -12,7 +12,8 @@ catchmeif404 product showroom. The anonymous-developer case-file persona is reti
   with screenshots hanging on a clothes-rail; new products are appended as new rack sections.
   Light theme only (the logo art is on white). Products: figdex (01, phone app), Maskman (02, a landscape web
   game at maskman.catchmeif404.com, added 2026-11-16 at the owner's request) and SantaPick (03, the Christmas site at
-  santapick.catchmeif404.com, added 2026-11-16 at the owner's request, also so AdSense review sees real content), followed
+  santapick.catchmeif404.com, added 2026-11-16 at the owner's request, also so AdSense review sees real content) and Seoul
+  Hanger (04, the Seoul shopping map at seoulhanger.catchmeif404.com, added 2026-12-10 at the owner's request), followed
   by a closing "next rail is empty (404)" section that holds contact.
 - `home.css` owns the homepage tokens, layout, and motion (scroll-driven animations use
   `animation-timeline` with a static fallback; `prefers-reduced-motion` is respected).
@@ -29,6 +30,8 @@ catchmeif404 product showroom. The anonymous-developer case-file persona is reti
   from the game's dev server with headless Chrome).
   `assets/santapick/icon.png` + `assets/santapick/{village,dress,challenge,room,test,home}.jpg` (720x1560, 2x phone captures
   of the local dev server with headless Chrome over CDP; test walkers and a test room, no real users).
+  `assets/seoulhanger/icon.png` + `assets/seoulhanger/{map,store-caption,store-page,sales,saved-list,languages}.jpg` (720x1560,
+  2x phone captures of the live site with headless Chrome via Playwright, reduced motion so the globe intro is skipped).
   The figdex screenshots (replaced 2026-11-26) are captures of app 0.8.4 against a local server with demo accounts;
   the figure photos in them are free-licence Unsplash photos (ids in `~/development-personal/figdex-store/posters-ko-v2/SOURCES.md`).
 - Adding a product: copy a rack section, give it an `id`, update the nav link and the rack index
