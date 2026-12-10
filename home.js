@@ -43,14 +43,16 @@ function fill(rack, index) {
   const hanger = hangersOf(rack)[index];
   const button = hanger.querySelector(".hanger-btn");
   const title = hanger.querySelector(".hanger-title");
-  const productName = rack.querySelector(".rack-name").textContent;
+  const name = rack.querySelector(".rack-name");
+  // names with an EN/KO pair (SantaPick, Seoul Hanger) keep both spans, so the CSS language switch picks one
+  const productName = name.querySelector(`[lang="${locale}"]`)?.textContent ?? name.textContent;
 
   // the big frame matches the rack's own (data-frame: phone for apps, screen for landscape web games)
   detailFrame.className = `frame frame--${rack.dataset.frame ?? "phone"} frame--big`;
   detailImg.src = button.dataset.src;
   detailImg.alt = `${productName} — ${title.querySelector(`[lang="${locale}"]`)?.textContent ?? title.textContent}`;
   detailIcon.src = rack.querySelector(".rack-icon")?.getAttribute("src") ?? "";
-  detailProduct.textContent = productName;
+  detailProduct.replaceChildren(...cloneChildren(name));
   detailNo.textContent = hanger.querySelector(".hanger-no").textContent;
   detailTitle.replaceChildren(...cloneChildren(title));
   detailDesc.replaceChildren(...cloneChildren(hanger.querySelector(".hanger-desc")));
