@@ -1,0 +1,5 @@
+
+  #actions { display:none !important; }
+  body:has(#demo-fallback) > :not(#demo-fallback) { visibility:hidden; }
+  #demo-fallback { position:fixed; inset:0; height:fit-content; width:min(90vw,520px); margin:auto; padding:24px; font:16px/1.6 system-ui; }
+  #demo-fallback a { color:var(--accent); }

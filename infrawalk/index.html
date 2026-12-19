@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="./mark.svg" />
+    <title>infrawalk · Interactive 3D infrastructure demo</title>
+    <meta name="description" content="Trace an order through a fictional store and compare cloud designs. No installation or cloud credentials required.">
+    <meta name="referrer" content="no-referrer">
+    <link rel="license" href="./licenses.txt">
+    <link rel="stylesheet" href="./fallback.css">
+    <script type="module" crossorigin src="./assets/index-C1Jpy8XR.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-ChKU1UkO.css">
+  </head>
+  <body>
+    <section id="demo-fallback">
+      <h1>infrawalk</h1>
+      <p>Loading the 3D map… If it doesn’t open, use a browser with WebGL 2 and JavaScript enabled.</p>
+      <p lang="ko">3D 지도를 여는 중입니다. 열리지 않으면 WebGL 2와 JavaScript를 지원하는 브라우저에서 다시 시도하세요.</p>
+      <a href="./preview.png">View map · 예제 지도</a> ·
+      <a href="https://github.com/catchmeif404/infrawalk#try-the-demo">Install · 설치</a>
+    </section>
+    <header id="bar">
+      <a class="mark" href="https://github.com/catchmeif404/infrawalk" target="_blank" rel="noopener noreferrer" aria-label="infrawalk">
+        <img src="./mark.svg" alt="" width="40" height="40" />
+        <span>infrawalk</span>
+      </a>
+      <span class="sep" aria-hidden="true"></span>
+      <strong id="title">infrawalk</strong>
+      <span class="spacer"></span>
+      <div class="search">
+        <span id="glass"></span><kbd>/</kbd>
+        <input id="search" role="combobox" aria-controls="results" aria-expanded="false" aria-autocomplete="list" type="search" autocomplete="off" spellcheck="false" />
+        <ul id="results" role="listbox" hidden></ul>
+      </div>
+      <span id="editinfo" hidden></span>
+      <div class="changed">
+        <button id="changed" type="button" hidden></button>
+        <div id="changedlist" hidden></div>
+      </div>
+      <div id="actions">
+        <button id="importMap" disabled></button>
+        <button id="exportMap" disabled></button>
+        <button id="github" aria-haspopup="dialog" disabled>GitHub</button>
+        <button id="ai" aria-haspopup="dialog" disabled>AI</button>
+      </div>
+      <button id="theme" type="button"></button>
+      <button id="lang" type="button"></button>
+      <button id="editbtn" type="button" aria-pressed="false" hidden></button>
+    </header>
+    <div id="repoCopy" hidden><span></span><a href="/"></a></div>
+    <div id="snapshot" hidden><span></span><button id="restore"></button></div>
+    <input type="file" id="mapFile" accept=".json,application/json" hidden />
+    <dialog id="transfer" aria-labelledby="transferTitle">
+      <div class="dialog-head"><h2 id="transferTitle"></h2><button id="dismiss">×</button></div>
+      <div id="transferBody"></div>
+    </dialog>
+    <div id="errors" hidden></div>
+    <main>
+      <nav id="spaces" aria-label="work spaces">
+        <div class="sp-head">
+          <span id="spacestitle"></span>
+          <button id="spacestoggle" type="button"></button>
+        </div>
+        <div id="spacelist"></div>
+        <div id="spacefoot"></div>
+        <div id="explorer"></div>
+      </nav>
+      <div id="workspace">
+        <div class="mapbar">
+          <nav id="crumbs"></nav>
+          <div class="group">
+            <button id="overview"></button>
+            <button id="compare" hidden></button>
+            <button id="dnsLayer" hidden></button>
+            <button id="inspector"></button>
+          </div>
+        </div>
+        <div id="stage">
+          <div id="labels"></div>
+          <div id="loading" role="status">
+            <img src="./mark.svg" alt="" width="40" height="40" />
+            <span id="loadingtext">infrawalk</span>
+          </div>
+          <p id="empty" hidden></p>
+        </div>
+        <div class="mapbar bottom">
+          <div class="group" id="summary"></div>
+          <div class="group">
+            <button id="minus"></button><output id="zoom"></output><button id="plus"></button>
+            <button id="fit"></button>
+            <button id="help" aria-expanded="false">?</button>
+          </div>
+          <p id="hint" hidden></p>
+        </div>
+        <div id="palette" hidden></div>
+      </div>
+      <aside id="panel" aria-live="polite"></aside>
+    </main>
+    <dialog id="choose"></dialog>
+    <div id="toast" role="status" hidden></div>
+    <div id="connectpick" role="dialog" hidden></div>
+    <div id="draghint" role="status" hidden></div>
+    <div id="dragghost" hidden></div>
+  </body>
+</html>

@@ -40,3 +40,10 @@ build command/output directory needed).
 Verified 2026-12-19 on [catchmeif404.com](https://catchmeif404.com/) after Cloudflare Pages deployed
 `ad3f042`. All six rails and 34 screenshots loaded at 1280px (EN) and 375px (KO).
 The infrawalk and nightshift detail panels responded to keyboard navigation and Escape.
+
+## infrawalk demo
+
+The [read-only demo](https://catchmeif404.com/infrawalk/) serves the fictional store bundled in
+infrawalk. In the infrawalk repository, run `npm ci` and `npm run build:demo` from `viewer/`.
+Replace this site's `infrawalk/` with that build's `viewer/dist/` and check the three tour steps in both languages.
+Never copy a live map or a running server's API response.
