@@ -24,7 +24,7 @@ catchmeif404 product showroom. The anonymous-developer case-file persona is reti
   `/privacy` and `/privacy.html` to `/` (the old page stayed live at `/privacy` until then).
 - Visual voice for the homepage: navy `#1B2430` and blue `#2F6BEB` from the 404 logo, Outfit /
   Noto Sans KR / JetBrains Mono. No tagline; the page says what it is (products).
-- Assets: `assets/logo-404.png`, `assets/figdex/icon.png`, `assets/figdex/{home,profile,detail,cabinet,dex,item}.jpg`,
+- Assets: `assets/logo-404.png`, `assets/figdex/icon.png`, `assets/figdex/{en,ko}-{orbit,home,solo,me,dex,ranking}.png`,
   and `assets/maskman/icon.png` + `assets/maskman/{title,versus,masks,map,camp,loot}.jpg` (1280x720, captured
   from the game's dev server with headless Chrome).
   `assets/santapick/icon.png` + `assets/santapick/{village,dress,challenge,room,test,home}.jpg` (720x1560, 2x phone captures
@@ -32,7 +32,7 @@ catchmeif404 product showroom. The anonymous-developer case-file persona is reti
   `assets/seoulhanger/icon.png` + `assets/seoulhanger/{map,store-caption,store-page,sales,saved-list,languages}.jpg` (720x1560,
   2x phone captures of the live site with headless Chrome via Playwright, reduced motion so the globe intro is skipped).
   `assets/infrawalk/` shows the fictional store from the bundled demo. `assets/nightshift/` uses the public v0.3.0 ticket replay.
-  The figdex screenshots (replaced 2026-11-26) are captures of app 0.8.4 against a local server with demo accounts;
+  The figdex screenshots (2026-12-19) use the v0.10.2 Flutter widgets with local demo fixtures. The icon is the release’s play_store_icon_512.png;
   the figure photos in them are free-licence Unsplash photos (ids in `~/development-personal/figdex-store/posters-ko-v2/SOURCES.md`).
 - Adding a product: copy a rack section, give it an `id`, update the nav link and the rack index
   number, put screenshots under `assets/<product>/`, and set `data-frame`: `phone` (portrait app shots, `.frame--phone`) or `screen` (16:9 web game shots,
