@@ -10,11 +10,10 @@ catchmeif404 product showroom. The anonymous-developer case-file persona is reti
 - Plain HTML, CSS, and JavaScript. There is no framework or build step.
 - `index.html` is a product showroom, not a case file. Each product is a `<section class="rack">`
   with screenshots hanging on a clothes-rail; new products are appended as new rack sections.
-  Light theme only (the logo art is on white). Products: figdex (01, phone app), Maskman (02, a landscape web
-  game at maskman.catchmeif404.com, added 2026-11-16 at the owner's request) and SantaPick (03, the Christmas site at
-  santapick.catchmeif404.com, added 2026-11-16 at the owner's request, also so AdSense review sees real content) and Seoul
-  Hanger (04, the Seoul shopping map at seoulhanger.catchmeif404.com, added 2026-12-10 at the owner's request), followed
-  by a closing "next rail is empty (404)" section that holds contact.
+  Light theme only (the logo art is on white). Products: figdex (01), Maskman (02), SantaPick (03),
+  Seoul Hanger (04), infrawalk (05) and nightshift (06), followed by contact.
+  For tool screenshots, use English images in `src` and Korean equivalents in `data-ko`.
+  The Products menu switches to a dropdown at 1020px.
 - `home.css` owns the homepage tokens, layout, and motion (scroll-driven animations use
   `animation-timeline` with a static fallback; `prefers-reduced-motion` is respected).
   `home.js` owns the EN/KO switch (`site-language` localStorage key) and the
@@ -32,6 +31,7 @@ catchmeif404 product showroom. The anonymous-developer case-file persona is reti
   of the local dev server with headless Chrome over CDP; test walkers and a test room, no real users).
   `assets/seoulhanger/icon.png` + `assets/seoulhanger/{map,store-caption,store-page,sales,saved-list,languages}.jpg` (720x1560,
   2x phone captures of the live site with headless Chrome via Playwright, reduced motion so the globe intro is skipped).
+  `assets/infrawalk/` shows the fictional store from the bundled demo. `assets/nightshift/` uses the public v0.3.0 ticket replay.
   The figdex screenshots (replaced 2026-11-26) are captures of app 0.8.4 against a local server with demo accounts;
   the figure photos in them are free-licence Unsplash photos (ids in `~/development-personal/figdex-store/posters-ko-v2/SOURCES.md`).
 - Adding a product: copy a rack section, give it an `id`, update the nav link and the rack index
@@ -56,12 +56,7 @@ theme only. Do not add a build tool or framework for a small content/layout chan
 
 ## Deployment
 
-Cloudflare Pages deploys this repository through its Git integration. Production releases follow
-the workspace tag policy described in the parent guidance; do not assume every push is a release.
-Last verified: see README "Deploy".
-
-The `feat/showroom-home` branch (commit `89d6f60`) is not merged to `main` and not deployed. The
-last verified record above describes the previous case-file homepage, not the showroom.
+Cloudflare Pages deploys the main branch through its Git integration. Verify the public URL after each deployment.
 
 ## Ads verification
 

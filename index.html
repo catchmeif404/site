@@ -6,10 +6,10 @@
   <meta name="google-adsense-account" content="ca-pub-6944124131865180">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6944124131865180" crossorigin="anonymous"></script>
   <title>catchmeif404</title>
-  <meta name="description" content="Apps built and run by catchmeif404.">
+  <meta name="description" content="Explore apps, games and open-source tools from catchmeif404, including figdex, infrawalk and nightshift.">
 
   <meta property="og:title" content="catchmeif404">
-  <meta property="og:description" content="Apps built and run by catchmeif404.">
+  <meta property="og:description" content="Explore apps, games and open-source tools from catchmeif404, including figdex, infrawalk and nightshift.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://catchmeif404.com">
   <meta name="twitter:card" content="summary">
@@ -20,16 +20,20 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&family=Noto+Sans+KR:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="home.css">
+  <link rel="stylesheet" href="home.css?v=6">
 </head>
 <body>
 
   <header class="topbar">
     <div class="topbar-inner">
-      <nav class="topbar-nav" aria-label="Products / 제품">
+      <button class="product-toggle" type="button" aria-controls="products" aria-expanded="false"><span lang="en">Products</span><span lang="ko">제품</span></button>
+      <nav id="products" class="topbar-nav" aria-label="Products / 제품">
         <a href="#figdex"><span class="nav-no">01</span>figdex</a>
         <a href="#maskman"><span class="nav-no">02</span>Maskman</a>
+        <a href="#santapick"><span class="nav-no">03</span>SantaPick</a>
         <a href="#seoulhanger"><span class="nav-no">04</span>Seoul Hanger</a>
+        <a href="#infrawalk"><span class="nav-no">05</span>infrawalk</a>
+        <a href="#nightshift"><span class="nav-no">06</span>nightshift</a>
       </nav>
       <a class="topbar-logo" href="#top" aria-label="catchmeif404">
         <img src="assets/logo-404.png" alt="" width="112" height="112">
@@ -66,7 +70,7 @@
         </div>
         <div class="rack-ctas">
           <a class="btn btn--solid" href="https://play.google.com/store/apps/details?id=com.figdex.figdex"><span lang="en">Get it on Google Play</span><span lang="ko">Google Play에서 받기</span></a>
-          <a class="btn btn--line" href="https://figdex-backend-production.up.railway.app/privacy.html"><span lang="en">Privacy</span><span lang="ko">개인정보처리방침</span></a>
+          <a class="btn btn--line" href="/figdex/privacy"><span lang="en">Privacy</span><span lang="ko">개인정보처리방침</span></a>
         </div>
       </div>
 
@@ -148,9 +152,7 @@
 
       <dl class="rack-info" hidden>
         <div><dt><span lang="en">Status</span><span lang="ko">상태</span></dt><dd><span lang="en">200 OK · live</span><span lang="ko">200 OK · 운영 중</span></dd></div>
-        <div><dt><span lang="en">Version</span><span lang="ko">버전</span></dt><dd>v0.8.4</dd></div>
-        <div><dt><span lang="en">Updated</span><span lang="ko">최근 배포</span></dt><dd>2026-11-26</dd></div>
-        <div><dt><span lang="en">Platforms</span><span lang="ko">플랫폼</span></dt><dd><span lang="en">Android (Google Play) · iOS (coming)</span><span lang="ko">Android(Google Play) · iOS(준비 중)</span></dd></div>
+        <div><dt><span lang="en">Platforms</span><span lang="ko">플랫폼</span></dt><dd><span lang="en">Android (Google Play)</span><span lang="ko">Android(Google Play)</span></dd></div>
       </dl>
 
       <a class="rack-cue" href="#maskman">
@@ -257,8 +259,6 @@
 
       <dl class="rack-info" hidden>
         <div><dt><span lang="en">Status</span><span lang="ko">상태</span></dt><dd><span lang="en">200 OK · beta</span><span lang="ko">200 OK · 베타</span></dd></div>
-        <div><dt><span lang="en">Version</span><span lang="ko">버전</span></dt><dd>v1.31.0</dd></div>
-        <div><dt><span lang="en">Updated</span><span lang="ko">최근 배포</span></dt><dd>2026-11-16</dd></div>
         <div><dt><span lang="en">Platforms</span><span lang="ko">플랫폼</span></dt><dd><span lang="en">Web · desktop, or a phone held sideways · English</span><span lang="ko">웹 · PC 또는 가로로 든 휴대폰 · 영어</span></dd></div>
       </dl>
 
@@ -366,8 +366,6 @@
 
       <dl class="rack-info" hidden>
         <div><dt><span lang="en">Status</span><span lang="ko">상태</span></dt><dd><span lang="en">200 OK · live</span><span lang="ko">200 OK · 운영 중</span></dd></div>
-        <div><dt><span lang="en">Version</span><span lang="ko">버전</span></dt><dd>v0.1.17</dd></div>
-        <div><dt><span lang="en">Updated</span><span lang="ko">최근 배포</span></dt><dd>2026-11-16</dd></div>
         <div><dt><span lang="en">Platforms</span><span lang="ko">플랫폼</span></dt><dd><span lang="en">Web · phone or desktop · Korean and English · no sign-up</span><span lang="ko">웹 · 휴대폰과 PC · 한국어와 영어 · 가입 없음</span></dd></div>
       </dl>
 
@@ -475,21 +473,203 @@
 
       <dl class="rack-info" hidden>
         <div><dt><span lang="en">Status</span><span lang="ko">상태</span></dt><dd><span lang="en">200 OK · live</span><span lang="ko">200 OK · 운영 중</span></dd></div>
-        <div><dt><span lang="en">Version</span><span lang="ko">버전</span></dt><dd>v0.11.2</dd></div>
-        <div><dt><span lang="en">Updated</span><span lang="ko">최근 배포</span></dt><dd>2026-12-10</dd></div>
         <div><dt><span lang="en">Platforms</span><span lang="ko">플랫폼</span></dt><dd><span lang="en">Web · phone or desktop · English, Chinese and Japanese · no sign-up</span><span lang="ko">웹 · 휴대폰과 PC · 영어·중국어·일본어 · 가입 없음</span></dd></div>
       </dl>
 
-      <a class="rack-cue" href="#contact">
+      <a class="rack-cue" href="#infrawalk">
         <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M7 2 V12 M3 8 L7 12 L11 8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
         <span lang="en">Next rail · 05</span><span lang="ko">다음 레일 · 05</span>
+      </a>
+    </section>
+
+    <section class="rack rack--tool" id="infrawalk" data-frame="screen">
+      <div class="rack-index" aria-hidden="true">05</div>
+      <p class="rack-kicker"><span lang="en">A local 3D infrastructure map</span><span lang="ko">내 컴퓨터에서 보는 3D 인프라 지도</span></p>
+      <div class="rack-label">
+        <img class="rack-icon" src="assets/infrawalk/icon.svg" alt="" width="64" height="64">
+        <div class="rack-title">
+          <div class="rack-name-row">
+            <h2 class="rack-name">infrawalk</h2>
+            <span class="chip chip--ok"><span lang="en">Open source</span><span lang="ko">오픈소스</span></span>
+            <span class="chip chip--outline">Apache 2.0</span>
+          </div>
+          <p class="rack-line"><span lang="en">Map AWS, Cloudflare, Supabase and Railway in 3D. Your map stays local by default.</span><span lang="ko">AWS, Cloudflare, Supabase, Railway를 3D로 탐색하세요. 지도는 기본적으로 내 컴퓨터에만 저장됩니다.</span></p>
+        </div>
+        <div class="rack-ctas">
+          <a class="btn btn--solid" href="https://github.com/catchmeif404/infrawalk">GitHub</a>
+          <a class="btn btn--line" href="https://github.com/catchmeif404/infrawalk/releases/latest"><span lang="en">Download</span><span lang="ko">다운로드</span></a>
+        </div>
+      </div>
+      <div class="rail-scroll">
+        <div class="rail">
+          <div class="rail-bar" aria-hidden="true"></div>
+          <ul class="hangers">
+            <li class="hanger" style="--i:0; --str:34px">
+              <button type="button" class="hanger-btn" data-src="assets/infrawalk/en1.png">
+                <span class="hanger-sway">
+                  <span class="hook" aria-hidden="true"></span>
+                  <span class="frame frame--screen"><img src="assets/infrawalk/en1.png" data-ko="assets/infrawalk/ko1.png" alt="" loading="lazy" width="1280" height="760"></span>
+                  <span class="hanger-title"><span lang="en">Cloud map</span><span lang="ko">전체 지도</span></span>
+                  <span class="hanger-no">01 / 06</span>
+                </span>
+              </button>
+              <div class="hanger-desc" hidden><span lang="en">Open a VPC and see how subnets, clusters and services fit together. Your map stays on your machine by default.</span><span lang="ko">VPC 안에서 서브넷, 클러스터, 서비스가 어떻게 배치됐는지 살펴보세요. 지도 데이터는 기본적으로 내 컴퓨터에만 저장됩니다.</span></div>
+            </li>
+            <li class="hanger" style="--i:1; --str:58px">
+              <button type="button" class="hanger-btn" data-src="assets/infrawalk/en2.png">
+                <span class="hanger-sway">
+                  <span class="hook" aria-hidden="true"></span>
+                  <span class="frame frame--screen"><img src="assets/infrawalk/en2.png" data-ko="assets/infrawalk/ko2.png" alt="" loading="lazy" width="1280" height="760"></span>
+                  <span class="hanger-title"><span lang="en">Store API</span><span lang="ko">주문 API</span></span>
+                  <span class="hanger-no">02 / 06</span>
+                </span>
+              </button>
+              <div class="hanger-desc" hidden><span lang="en">Select Store API to trace its database, cache and queue. Inspect the evidence behind each connection.</span><span lang="ko">Store API를 선택해 연결된 DB, 캐시, 큐를 찾고 연결의 근거를 확인하세요.</span></div>
+            </li>
+            <li class="hanger" style="--i:2; --str:24px">
+              <button type="button" class="hanger-btn" data-src="assets/infrawalk/en3.png">
+                <span class="hanger-sway">
+                  <span class="hook" aria-hidden="true"></span>
+                  <span class="frame frame--screen"><img src="assets/infrawalk/en3.png" data-ko="assets/infrawalk/ko3.png" alt="" loading="lazy" width="1280" height="760"></span>
+                  <span class="hanger-title"><span lang="en">Order queue</span><span lang="ko">주문 큐</span></span>
+                  <span class="hanger-no">03 / 06</span>
+                </span>
+              </button>
+              <div class="hanger-desc" hidden><span lang="en">See which service sends orders to the queue and which worker picks them up.</span><span lang="ko">큐에 주문을 보내는 서비스와 주문을 가져가는 워커를 한 화면에서 확인하세요.</span></div>
+            </li>
+            <li class="hanger" style="--i:3; --str:48px">
+              <button type="button" class="hanger-btn" data-src="assets/infrawalk/en4.png">
+                <span class="hanger-sway">
+                  <span class="hook" aria-hidden="true"></span>
+                  <span class="frame frame--screen"><img src="assets/infrawalk/en4.png" data-ko="assets/infrawalk/ko4.png" alt="" loading="lazy" width="1280" height="760"></span>
+                  <span class="hanger-title"><span lang="en">Compare</span><span lang="ko">변경안 비교</span></span>
+                  <span class="hanger-no">04 / 06</span>
+                </span>
+              </button>
+              <div class="hanger-desc" hidden><span lang="en">Compare the proposed layout with the current map. Check the three additions, one removal and one move.</span><span lang="ko">현재 지도와 설계안을 비교하세요. 추가 3건, 삭제 1건, 이동 1건을 확인할 수 있습니다.</span></div>
+            </li>
+            <li class="hanger" style="--i:4; --str:32px">
+              <button type="button" class="hanger-btn" data-src="assets/infrawalk/en5.png">
+                <span class="hanger-sway">
+                  <span class="hook" aria-hidden="true"></span>
+                  <span class="frame frame--screen"><img src="assets/infrawalk/en5.png" data-ko="assets/infrawalk/ko5.png" alt="" loading="lazy" width="1280" height="760"></span>
+                  <span class="hanger-title"><span lang="en">Worker</span><span lang="ko">워커</span></span>
+                  <span class="hanger-no">05 / 06</span>
+                </span>
+              </button>
+              <div class="hanger-desc" hidden><span lang="en">Follow Order worker to its new cluster and check its connection to the queue.</span><span lang="ko">새 클러스터로 이동한 Order worker가 주문 큐와 어떻게 연결되는지 살펴보세요.</span></div>
+            </li>
+            <li class="hanger" style="--i:5; --str:60px">
+              <button type="button" class="hanger-btn" data-src="assets/infrawalk/en6.png">
+                <span class="hanger-sway">
+                  <span class="hook" aria-hidden="true"></span>
+                  <span class="frame frame--screen"><img src="assets/infrawalk/en6.png" data-ko="assets/infrawalk/ko6.png" alt="" loading="lazy" width="1280" height="760"></span>
+                  <span class="hanger-title"><span lang="en">Edit a copy</span><span lang="ko">사본 편집</span></span>
+                  <span class="hanger-no">06 / 06</span>
+                </span>
+              </button>
+              <div class="hanger-desc" hidden><span lang="en">Drag parts onto the map and connect them. Edits update local HCL files and leave the cloud unchanged.</span><span lang="ko">지도에 부품을 끌어 놓고 연결해 보세요. 편집 내용은 로컬 HCL 파일에만 반영됩니다.</span></div>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <p class="rack-hint"><span lang="en">Tap a screen for details</span><span lang="ko">화면을 눌러 자세히 보기</span></p>
+      <dl class="rack-info" hidden>
+        <div><dt><span lang="en">Platform</span><span lang="ko">실행 환경</span></dt><dd>macOS · Linux · Windows</dd></div>
+        <div><dt><span lang="en">License</span><span lang="ko">라이선스</span></dt><dd>Apache 2.0</dd></div>
+        <div><dt><span lang="en">Install</span><span lang="ko">설치</span></dt><dd>brew install catchmeif404/tap/infrawalk</dd></div>
+      </dl>
+      <a class="rack-cue" href="#nightshift">
+        <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M7 2 V12 M3 8 L7 12 L11 8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span lang="en">Next rail · 06</span><span lang="ko">다음 레일 · 06</span>
+      </a>
+    </section>
+
+    <section class="rack rack--tool" id="nightshift" data-frame="screen">
+      <div class="rack-index" aria-hidden="true">06</div>
+      <p class="rack-kicker"><span lang="en">A queue for coding agents</span><span lang="ko">코딩 에이전트 작업 큐</span></p>
+      <div class="rack-label">
+        <img class="rack-icon" src="assets/nightshift/icon.svg" alt="" width="64" height="64">
+        <div class="rack-title">
+          <div class="rack-name-row">
+            <h2 class="rack-name">nightshift</h2>
+            <span class="chip chip--ok"><span lang="en">Open source</span><span lang="ko">오픈소스</span></span>
+            <span class="chip chip--outline">MIT</span>
+          </div>
+          <p class="rack-line"><span lang="en">One agent builds your ticket. Another reviews the changes before you merge.</span><span lang="ko">한 에이전트가 티켓을 구현하고 다른 에이전트가 병합 전에 검토합니다.</span></p>
+        </div>
+        <div class="rack-ctas">
+          <a class="btn btn--solid" href="https://github.com/catchmeif404/nightshift">GitHub</a>
+          <a class="btn btn--line" href="https://github.com/catchmeif404/nightshift/blob/main/docs/INSTALL.md"><span lang="en">Install guide</span><span lang="ko">설치 가이드</span></a>
+        </div>
+      </div>
+      <div class="rail-scroll">
+        <div class="rail">
+          <div class="rail-bar" aria-hidden="true"></div>
+          <ul class="hangers">
+            <li class="hanger" style="--i:0; --str:34px">
+              <button type="button" class="hanger-btn" data-src="assets/nightshift/en1.png">
+                <span class="hanger-sway">
+                  <span class="hook" aria-hidden="true"></span>
+                  <span class="frame frame--screen"><img src="assets/nightshift/en1.png" data-ko="assets/nightshift/ko1.png" alt="" loading="lazy" width="1000" height="620"></span>
+                  <span class="hanger-title"><span lang="en">Ticket</span><span lang="ko">티켓 등록</span></span>
+                  <span class="hanger-no">01 / 04</span>
+                </span>
+              </button>
+              <div class="hanger-desc" hidden><span lang="en">Start with a small ticket. This demo asks for a helper that turns text into URL slugs.</span><span lang="ko">작은 티켓 하나로 시작합니다. 이 데모에서는 문장을 URL에 쓸 문자열로 변환하는 함수를 요청합니다.</span></div>
+            </li>
+            <li class="hanger" style="--i:1; --str:58px">
+              <button type="button" class="hanger-btn" data-src="assets/nightshift/en2.png">
+                <span class="hanger-sway">
+                  <span class="hook" aria-hidden="true"></span>
+                  <span class="frame frame--screen"><img src="assets/nightshift/en2.png" data-ko="assets/nightshift/ko2.png" alt="" loading="lazy" width="1000" height="620"></span>
+                  <span class="hanger-title"><span lang="en">Build</span><span lang="ko">구현</span></span>
+                  <span class="hanger-no">02 / 04</span>
+                </span>
+              </button>
+              <div class="hanger-desc" hidden><span lang="en">The first coding agent implements the ticket on a separate branch. Follow its progress in the logs.</span><span lang="ko">첫 번째 코딩 에이전트가 별도 브랜치에서 티켓을 구현합니다. 로그에서 진행 상황을 확인하세요.</span></div>
+            </li>
+            <li class="hanger" style="--i:2; --str:24px">
+              <button type="button" class="hanger-btn" data-src="assets/nightshift/en3.png">
+                <span class="hanger-sway">
+                  <span class="hook" aria-hidden="true"></span>
+                  <span class="frame frame--screen"><img src="assets/nightshift/en3.png" data-ko="assets/nightshift/ko3.png" alt="" loading="lazy" width="1000" height="620"></span>
+                  <span class="hanger-title"><span lang="en">Review</span><span lang="ko">검토</span></span>
+                  <span class="hanger-no">03 / 04</span>
+                </span>
+              </button>
+              <div class="hanger-desc" hidden><span lang="en">The reviewer spots a bug that strips Korean letters, fixes the pattern and adds a regression test.</span><span lang="ko">검토 에이전트가 한글이 사라지는 오류를 발견해 정규식을 고치고 회귀 테스트를 추가합니다.</span></div>
+            </li>
+            <li class="hanger" style="--i:3; --str:48px">
+              <button type="button" class="hanger-btn" data-src="assets/nightshift/en4.png">
+                <span class="hanger-sway">
+                  <span class="hook" aria-hidden="true"></span>
+                  <span class="frame frame--screen"><img src="assets/nightshift/en4.png" data-ko="assets/nightshift/ko4.png" alt="" loading="lazy" width="1000" height="620"></span>
+                  <span class="hanger-title"><span lang="en">Handoff</span><span lang="ko">병합 준비</span></span>
+                  <span class="hanger-no">04 / 04</span>
+                </span>
+              </button>
+              <div class="hanger-desc" hidden><span lang="en">Inspect both commits before merging. In this run, the main branch stays untouched until you decide.</span><span lang="ko">구현과 수정 커밋을 함께 확인하세요. 이 데모에서는 직접 병합하기 전까지 main 브랜치가 바뀌지 않습니다.</span></div>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <p class="rack-hint"><span lang="en">Tap a screen for details</span><span lang="ko">화면을 눌러 자세히 보기</span></p>
+      <dl class="rack-info" hidden>
+        <div><dt><span lang="en">Platform</span><span lang="ko">실행 환경</span></dt><dd>Node.js 20+</dd></div>
+        <div><dt><span lang="en">License</span><span lang="ko">라이선스</span></dt><dd>MIT</dd></div>
+        <div><dt><span lang="en">Install</span><span lang="ko">설치</span></dt><dd>npm install -g @catchmeif404/nightshift</dd></div>
+      </dl>
+      <a class="rack-cue" href="#contact">
+        <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M7 2 V12 M3 8 L7 12 L11 8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span lang="en">Next rail · 07</span><span lang="ko">다음 레일 · 07</span>
       </a>
     </section>
 
     <section class="next" id="contact">
       <div class="next-inner sd-rise">
         <div class="next-copy">
-          <p class="next-kicker"><span lang="en">05 · Coming next</span><span lang="ko">05 · 다음 제품</span></p>
+          <p class="next-kicker"><span lang="en">07 · Coming next</span><span lang="ko">07 · 다음 제품</span></p>
           <h2><span lang="en">The next rail is still empty.</span><span lang="ko">다음 레일은 아직 비어 있습니다.</span></h2>
           <p><span lang="en">New products get hung below this one. For partnerships or questions, send an email.</span><span lang="ko">새 제품이 나오면 이 아래에 걸립니다. 제휴나 문의는 메일로 받습니다.</span></p>
         </div>
@@ -544,6 +724,6 @@
     </button>
   </div>
 
-  <script src="home.js"></script>
+  <script src="home.js?v=6"></script>
 </body>
 </html>

@@ -15,6 +15,32 @@ document.querySelectorAll("[data-lang]").forEach((button) => {
   });
 });
 
+if (locale === "ko") {
+  document.querySelectorAll(".hanger-btn img[data-ko]").forEach((img) => {
+    img.src = img.dataset.ko;
+    img.closest(".hanger-btn").dataset.src = img.dataset.ko;
+  });
+}
+
+const toggle = document.querySelector(".product-toggle");
+const products = document.getElementById("products");
+const closeMenu = () => toggle.setAttribute("aria-expanded", "false");
+toggle.addEventListener("click", () => {
+  toggle.setAttribute("aria-expanded", String(toggle.getAttribute("aria-expanded") !== "true"));
+});
+document.addEventListener("click", (event) => {
+  if (!toggle.contains(event.target)) closeMenu();
+});
+document.addEventListener("focusin", (event) => {
+  if (!products.contains(event.target) && event.target !== toggle) closeMenu();
+});
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape" && toggle.getAttribute("aria-expanded") === "true") {
+    closeMenu();
+    toggle.focus();
+  }
+});
+
 // ---- detail overlay: a piece taken off the rail ----
 // Everything shown here is read from the rack's own markup, so a new product only needs a new
 // <section class="rack"> in index.html.
