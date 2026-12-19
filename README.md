@@ -36,3 +36,7 @@ going to production.
 
 Static site, deployed via Cloudflare Pages (git integration — pushing to `main` redeploys, no
 build command/output directory needed).
+
+Verified 2026-12-19 on [catchmeif404.com](https://catchmeif404.com/) after Cloudflare Pages deployed
+`ad3f042`. All six rails and 34 screenshots loaded at 1280px (EN) and 375px (KO).
+The infrawalk and nightshift detail panels responded to keyboard navigation and Escape.
