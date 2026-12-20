@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>infrawalk · World</title>
+    <link rel="icon" href="../mark.svg" />
+    <script type="module" crossorigin src="../assets/index-D3UdCzqB.js"></script>
+    <link rel="modulepreload" crossorigin href="../assets/layout-Bm5dtDJp.js">
+    <link rel="stylesheet" crossorigin href="../assets/layout-CYgkYFG0.css">
+    <link rel="stylesheet" crossorigin href="../assets/index-CeTjPamp.css">
+  </head>
+  <body>
+    <header>
+      <img src="../mark.svg" width="34" alt="" /><b>infrawalk</b>
+      <div class="switch"><button id="map">Map</button><button id="world" aria-pressed="true">World</button></div>
+      <span id="status">3D / PREVIEW</span>
+      <div class="spacer"></div>
+      <div id="searchbox">
+        <input id="search" type="search" autocomplete="off" /><kbd>/</kbd>
+        <div id="hits" hidden></div>
+      </div>
+      <button id="theme"></button><button id="lang"></button>
+    </header>
+    <main>
+      <canvas id="view"></canvas>
+      <div id="labels"></div>
+      <div id="bread"></div>
+      <div id="places" class="glass"></div>
+      <section id="info" class="glass" hidden></section>
+      <div id="trip" class="glass" hidden></div>
+      <div id="dock" class="glass">
+        <button id="home"></button><button id="explode" aria-pressed="false"></button>
+        <button id="wires" aria-pressed="true"></button><button id="ride"></button>
+      </div>
+      <div id="zoom" class="glass"><button id="plus">+</button><button id="minus">−</button></div>
+      <div id="density"></div>
+      <div id="hint"></div>
+      <div id="loading" role="status">infrawalk · World</div>
+    </main>
+
+  </body>
+</html>

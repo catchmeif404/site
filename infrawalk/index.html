@@ -9,8 +9,10 @@
     <meta name="referrer" content="no-referrer">
     <link rel="license" href="./licenses.txt">
     <link rel="stylesheet" href="./fallback.css">
-    <script type="module" crossorigin src="./assets/index-C1Jpy8XR.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-ChKU1UkO.css">
+    <script type="module" crossorigin src="./assets/index-DzLQB2Eb.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/layout-Bm5dtDJp.js">
+    <link rel="stylesheet" crossorigin href="./assets/layout-CYgkYFG0.css">
+    <link rel="stylesheet" crossorigin href="./assets/index-DZ058Zvq.css">
   </head>
   <body>
     <section id="demo-fallback">
@@ -25,6 +27,7 @@
         <img src="./mark.svg" alt="" width="40" height="40" />
         <span>infrawalk</span>
       </a>
+      <button type="button" id="worldView" hidden>World</button>
       <span class="sep" aria-hidden="true"></span>
       <strong id="title">infrawalk</strong>
       <span class="spacer"></span>
@@ -44,6 +47,7 @@
         <button id="github" aria-haspopup="dialog" disabled>GitHub</button>
         <button id="ai" aria-haspopup="dialog" disabled>AI</button>
       </div>
+      <button id="quality" type="button" aria-haspopup="dialog" hidden></button>
       <button id="theme" type="button"></button>
       <button id="lang" type="button"></button>
       <button id="editbtn" type="button" aria-pressed="false" hidden></button>
@@ -97,6 +101,10 @@
       </div>
       <aside id="panel" aria-live="polite"></aside>
     </main>
+    <dialog id="qualityDialog" aria-labelledby="qualityTitle">
+      <div class="dialog-head"><h2 id="qualityTitle"></h2><button id="qualityClose" type="button">×</button></div>
+      <div id="qualityBody"></div>
+    </dialog>
     <dialog id="choose"></dialog>
     <div id="toast" role="status" hidden></div>
     <div id="connectpick" role="dialog" hidden></div>
