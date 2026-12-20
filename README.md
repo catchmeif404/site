@@ -47,3 +47,8 @@ The [read-only demo](https://catchmeif404.com/infrawalk/) serves the fictional s
 infrawalk. In the infrawalk repository, run `npm ci` and `npm run build:demo` from `viewer/`.
 Replace this site's `infrawalk/` with that build's `viewer/dist/` and check the three tour steps in both languages.
 Never copy a live map or a running server's API response.
+
+[World](https://catchmeif404.com/infrawalk/world/) is included as of infrawalk v0.2.0.
+Verified on 2026-12-20 after Cloudflare Pages deployed `1634e39`: the six showroom previews,
+queue impact, Map quality and workspace comparison worked on the live site at 1440px (EN)
+and 375px (KO). The deployed store JSON matched the fictional demo build.
