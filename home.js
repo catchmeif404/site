@@ -70,7 +70,7 @@ function fill(rack, index) {
   const button = hanger.querySelector(".hanger-btn");
   const title = hanger.querySelector(".hanger-title");
   const name = rack.querySelector(".rack-name");
-  // names with an EN/KO pair (SantaPick, Seoul Hanger) keep both spans, so the CSS language switch picks one
+  // names with an EN/KO pair (SantaPick) keep both spans, so the CSS language switch picks one
   const productName = name.querySelector(`[lang="${locale}"]`)?.textContent ?? name.textContent;
 
   // the big frame matches the rack's own (data-frame: phone for apps, screen for landscape web games)
