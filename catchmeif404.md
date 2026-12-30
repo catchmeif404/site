@@ -11,7 +11,7 @@ catchmeif404 product showroom. The anonymous-developer case-file persona is reti
 - `index.html` is a product showroom, not a case file. Each product is a `<section class="rack">`
   with screenshots hanging on a clothes-rail; new products are appended as new rack sections.
   Light theme only (the logo art is on white). Products: figdex (01), Maskman (02), SantaPick (03),
-  Seoul Hanger (04), infrawalk (05) and nightshift (06), followed by contact.
+  infrawalk (04) and nightshift (05), followed by contact.
   For tool screenshots, use English images in `src` and Korean equivalents in `data-ko`.
   The Products menu switches to a dropdown at 1020px.
 - `home.css` owns the homepage tokens, layout, and motion (scroll-driven animations use
@@ -29,8 +29,7 @@ catchmeif404 product showroom. The anonymous-developer case-file persona is reti
   from the game's dev server with headless Chrome).
   `assets/santapick/icon.png` + `assets/santapick/{village,dress,challenge,room,test,home}.jpg` (720x1560, 2x phone captures
   of the local dev server with headless Chrome over CDP; test walkers and a test room, no real users).
-  `assets/seoulhanger/icon.png` + `assets/seoulhanger/{map,store-caption,store-page,sales,saved-list,languages}.jpg` (720x1560,
-  2x phone captures of the live site with headless Chrome via Playwright, reduced motion so the globe intro is skipped).
+  The Seoul Hanger rail was removed on 2026-12-30 when the service was shut down (owner decision).
   `assets/infrawalk/` shows the fictional store from the bundled demo. `assets/nightshift/` uses the public v0.3.0 ticket replay.
   The figdex screenshots (2026-12-19) use the v0.10.2 Flutter widgets with local demo fixtures. The icon is the release’s play_store_icon_512.png;
   the figure photos in them are free-licence Unsplash photos (ids in `~/development-personal/figdex-store/posters-ko-v2/SOURCES.md`).

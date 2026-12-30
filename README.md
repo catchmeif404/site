@@ -1,6 +1,6 @@
 # catchmeif404.com
 
-The [catchmeif404 showroom](https://catchmeif404.com) features figdex, Maskman, SantaPick, Seoul Hanger,
+The [catchmeif404 showroom](https://catchmeif404.com) features figdex, Maskman, SantaPick,
 [infrawalk](https://catchmeif404.com/#infrawalk) and [nightshift](https://catchmeif404.com/#nightshift). figdex's
 OAuth pages live under `/figdex/`.
 The homepage can be read in English or Korean with the EN/한국어 switch.
